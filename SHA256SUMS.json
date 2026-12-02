@@ -1,0 +1,16 @@
+{
+  ".gitignore": "9eb17fefb8561eb44f2e27a9a21924e63ab4dcdb1306a3bdd81280694140e8b3",
+  "INSTALL.md": "3e9c9b6f7c92e6020cb72500c45729f267ba8ebca011c077f87fc30e7d54857e",
+  "LICENSE": "359b7e41f2cdcbd805a1f7dc20fe6adacbd69358b0fe75701b5c0f930ee3cc98",
+  "README.md": "79c93ceaf8279ee24e9c0b8946637219023eb741e14cbcecbc381f438f4f371b",
+  "SECURITY.md": "7a89242763a14985b7b744a1f5c4c8a9ad0dddbc3a9971993605d42ec474099a",
+  "TESTING.md": "687d927750d57be846e765fbd6a3f99920a8c0bee681325b96b6b446c3483097",
+  "THIRD_PARTY_NOTICES.md": "db0e48ea5290bb381d7161cb977f470f003b4ec2a1e3bfcd56a834071fcf9426",
+  "build.py": "1d3cf65e7f3ace7bfbbff134bc075a9c8bb7266c1cc0f076ad33827e6304d369",
+  "dns-observation.json": "caa249a08f60cb7aeff90c23c0cf9090d27eef6ce1b7d19acb13dec0e7ee5a9e",
+  "hongguo-lite-MIT.txt": "3e55705797fdb06f9d0b08e40a2e9adddf1a4946a52fce1fd640db20bb5de639",
+  "hongguo-short-drama-scoped-dns.mobileconfig": "cdb40b19cb7a6e8ab24a95da81755634e49ddec01886b7c0739cf27bf776fd0c",
+  "rules.json": "6a7aa73915a080fe064589d44204e0e38ca16e249d5ce4e7bc2797216abc6a73",
+  "validation.json": "4191bb3d8cafdc6d461a03682e46334e5ab1f362014f84a9089ca94cd077fbfe",
+  "verify.py": "cc7d2a6bd541be5db5ea5299c83f078dadfac276d536b5db96105ef9a9ccf4f2"
+}
