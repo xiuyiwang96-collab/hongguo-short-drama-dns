@@ -1,0 +1,39 @@
+{
+  "status": "CANDIDATE",
+  "profile_sha256": "cdb40b19cb7a6e8ab24a95da81755634e49ddec01886b7c0739cf27bf776fd0c",
+  "offline_results": [
+    {
+      "check": "Reproducible offline artifact",
+      "status": "PASS"
+    },
+    {
+      "check": "DNS-only allowlist, removable independent namespace",
+      "status": "PASS"
+    },
+    {
+      "check": "Protected samples and domain boundaries (model only)",
+      "status": "PASS"
+    },
+    {
+      "check": "Reject output traversal and outside writes",
+      "status": "PASS"
+    },
+    {
+      "check": "Reject broad domains, wildcard, duplicate and resolver substitution",
+      "status": "PASS"
+    },
+    {
+      "check": "Python syntax and required notices",
+      "status": "PASS"
+    }
+  ],
+  "phone_installation": "PHONE_TEST_REQUIRED",
+  "all_ios_versions": "UNKNOWN",
+  "advertising_effect": "UNKNOWN",
+  "apple_schema_review": {
+    "status": "PASS",
+    "scope": "used DNS keys and value types checked against pinned schema; not device acceptance",
+    "schema_commit": "9e7fdbe23990b2551c4b29b39bc8b0de956805eb"
+  },
+  "user_scope_change": "Owner accepts that reward ads and points may fail; previous preserve-rewards HOLD remains historical and is not satisfied by this candidate."
+}
