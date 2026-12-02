@@ -1,0 +1,2292 @@
+{
+  "date": "2026-12-02",
+  "scope": "Current computer synthetic DoH A/AAAA queries; not phone tests; TLS validation enabled; no system DNS change",
+  "results": [
+    {
+      "kind": "filter",
+      "domain": "ads3-normal.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 3680
+    },
+    {
+      "kind": "filter",
+      "domain": "ads3-normal.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1914
+    },
+    {
+      "kind": "filter",
+      "domain": "ads5-normal.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2854
+    },
+    {
+      "kind": "filter",
+      "domain": "ads5-normal.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2688
+    },
+    {
+      "kind": "filter",
+      "domain": "api-access.pangolin-sdk-toutiao.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2872
+    },
+    {
+      "kind": "filter",
+      "domain": "api-access.pangolin-sdk-toutiao.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2058
+    },
+    {
+      "kind": "filter",
+      "domain": "api-access.pangolin-sdk-toutiao1.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1922
+    },
+    {
+      "kind": "filter",
+      "domain": "api-access.pangolin-sdk-toutiao1.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1453
+    },
+    {
+      "kind": "filter",
+      "domain": "pglstatp-toutiao.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1964
+    },
+    {
+      "kind": "filter",
+      "domain": "pglstatp-toutiao.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 912
+    },
+    {
+      "kind": "filter",
+      "domain": "pglstatp-toutiao-b.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 2302
+    },
+    {
+      "kind": "filter",
+      "domain": "pglstatp-toutiao-b.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1175
+    },
+    {
+      "kind": "filter",
+      "domain": "p6-ad-sign.byteimg.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 3,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "162.128.226.8",
+          "ttl": 99
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2695
+    },
+    {
+      "kind": "filter",
+      "domain": "p6-ad-sign.byteimg.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 4,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2408:873c:8010:b::e5",
+          "ttl": 99
+        },
+        {
+          "type": 28,
+          "ip": "2408:873c:8010:b::fc",
+          "ttl": 99
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2943
+    },
+    {
+      "kind": "filter",
+      "domain": "p9-ad-sign.byteimg.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 5,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "128.14.180.34",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "128.14.180.35",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2608
+    },
+    {
+      "kind": "filter",
+      "domain": "p9-ad-sign.byteimg.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 12,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:1a",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:1f",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:26",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:16",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:1c",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:18",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:1d",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:19",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:1e",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2783
+    },
+    {
+      "kind": "filter",
+      "domain": "reading.snssdk.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 11,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "47.246.48.178",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.179",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.180",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.181",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.182",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.183",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.184",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.185",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 3018
+    },
+    {
+      "kind": "filter",
+      "domain": "reading.snssdk.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 5,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2404:2280:199:0:3::13",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2404:2280:199:0:3::12",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1511
+    },
+    {
+      "kind": "filter",
+      "domain": "v0-video-cn-private.qznovelvod.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 11,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "111.62.113.24",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "111.63.62.255",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "106.38.222.131",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "106.38.222.133",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "106.38.222.135",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "110.249.198.47",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "110.249.198.83",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "110.249.198.84",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "111.62.113.23",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2048
+    },
+    {
+      "kind": "filter",
+      "domain": "v0-video-cn-private.qznovelvod.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 2,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 2993
+    },
+    {
+      "kind": "filter",
+      "domain": "imap.gmail.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 2,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "172.253.62.108",
+          "ttl": 288
+        },
+        {
+          "type": 1,
+          "ip": "172.253.62.109",
+          "ttl": 288
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2395
+    },
+    {
+      "kind": "filter",
+      "domain": "imap.gmail.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 2,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2607:f8b0:4004:c19::6d",
+          "ttl": 300
+        },
+        {
+          "type": 28,
+          "ip": "2607:f8b0:4004:c19::6c",
+          "ttl": 300
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1127
+    },
+    {
+      "kind": "filter",
+      "domain": "outlook.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 9,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "52.96.111.82",
+          "ttl": 81
+        },
+        {
+          "type": 1,
+          "ip": "52.96.172.98",
+          "ttl": 81
+        },
+        {
+          "type": 1,
+          "ip": "52.96.214.50",
+          "ttl": 81
+        },
+        {
+          "type": 1,
+          "ip": "52.96.222.194",
+          "ttl": 81
+        },
+        {
+          "type": 1,
+          "ip": "52.96.222.226",
+          "ttl": 81
+        },
+        {
+          "type": 1,
+          "ip": "52.96.223.2",
+          "ttl": 81
+        },
+        {
+          "type": 1,
+          "ip": "52.96.228.130",
+          "ttl": 81
+        },
+        {
+          "type": 1,
+          "ip": "52.96.229.242",
+          "ttl": 81
+        },
+        {
+          "type": 1,
+          "ip": "52.96.91.34",
+          "ttl": 81
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1247
+    },
+    {
+      "kind": "filter",
+      "domain": "outlook.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1136
+    },
+    {
+      "kind": "control",
+      "domain": "ads3-normal.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 10,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "47.246.48.183",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.185",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.179",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.180",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.182",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.181",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.178",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.184",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 920
+    },
+    {
+      "kind": "control",
+      "domain": "ads3-normal.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 4,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2404:2280:199:0:3::12",
+          "ttl": 55
+        },
+        {
+          "type": 28,
+          "ip": "2404:2280:199:0:3::13",
+          "ttl": 55
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 694
+    },
+    {
+      "kind": "control",
+      "domain": "ads5-normal.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 4,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "98.96.213.145",
+          "ttl": 115
+        },
+        {
+          "type": 1,
+          "ip": "98.96.242.53",
+          "ttl": 115
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1983
+    },
+    {
+      "kind": "control",
+      "domain": "ads5-normal.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 4,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2607:a400:c:312::9",
+          "ttl": 116
+        },
+        {
+          "type": 28,
+          "ip": "2604:980:3007:124::2a",
+          "ttl": 116
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 907
+    },
+    {
+      "kind": "control",
+      "domain": "api-access.pangolin-sdk-toutiao.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 11,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "103.78.127.172",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "103.78.127.165",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "103.78.127.166",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "103.78.127.167",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "103.78.127.168",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "103.78.127.169",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "103.78.127.170",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "103.78.127.171",
+          "ttl": 56
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 4434
+    },
+    {
+      "kind": "control",
+      "domain": "api-access.pangolin-sdk-toutiao.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 3,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1329
+    },
+    {
+      "kind": "control",
+      "domain": "api-access.pangolin-sdk-toutiao1.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 19,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "155.102.167.200",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.179",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "155.102.167.193",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.180",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "155.102.167.194",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.181",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "155.102.167.195",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.182",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "155.102.167.196",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.183",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "155.102.167.197",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.184",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "155.102.167.198",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.185",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "155.102.167.199",
+          "ttl": 54
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.178",
+          "ttl": 54
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1344
+    },
+    {
+      "kind": "control",
+      "domain": "api-access.pangolin-sdk-toutiao1.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 3,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1792
+    },
+    {
+      "kind": "control",
+      "domain": "pglstatp-toutiao.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1931
+    },
+    {
+      "kind": "control",
+      "domain": "pglstatp-toutiao.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 908
+    },
+    {
+      "kind": "control",
+      "domain": "pglstatp-toutiao-b.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 914
+    },
+    {
+      "kind": "control",
+      "domain": "pglstatp-toutiao-b.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 2197
+    },
+    {
+      "kind": "control",
+      "domain": "p6-ad-sign.byteimg.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 3,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "162.128.226.8",
+          "ttl": 95
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 902
+    },
+    {
+      "kind": "control",
+      "domain": "p6-ad-sign.byteimg.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 4,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2408:873c:8010:b::e5",
+          "ttl": 96
+        },
+        {
+          "type": 28,
+          "ip": "2408:873c:8010:b::fc",
+          "ttl": 96
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 696
+    },
+    {
+      "kind": "control",
+      "domain": "p9-ad-sign.byteimg.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 5,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "128.14.180.35",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "128.14.180.34",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2960
+    },
+    {
+      "kind": "control",
+      "domain": "p9-ad-sign.byteimg.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 12,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:18",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:1d",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:19",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:1e",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:1a",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:1f",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:26",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:16",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2407:2440:3::1:1c",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2475
+    },
+    {
+      "kind": "control",
+      "domain": "reading.snssdk.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 11,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "47.246.48.181",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.182",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.183",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.184",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.185",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.178",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.179",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.180",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 709
+    },
+    {
+      "kind": "control",
+      "domain": "reading.snssdk.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 5,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2404:2280:199:0:3::13",
+          "ttl": 60
+        },
+        {
+          "type": 28,
+          "ip": "2404:2280:199:0:3::12",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1553
+    },
+    {
+      "kind": "control",
+      "domain": "v0-video-cn-private.qznovelvod.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 11,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "106.38.222.135",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "110.249.198.47",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "110.249.198.83",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "110.249.198.84",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "111.62.113.23",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "111.62.113.24",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "111.63.62.255",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "106.38.222.131",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "106.38.222.133",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 904
+    },
+    {
+      "kind": "control",
+      "domain": "v0-video-cn-private.qznovelvod.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 2,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 914
+    },
+    {
+      "kind": "control",
+      "domain": "imap.gmail.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 2,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "172.253.62.109",
+          "ttl": 283
+        },
+        {
+          "type": 1,
+          "ip": "172.253.62.108",
+          "ttl": 283
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 3453
+    },
+    {
+      "kind": "control",
+      "domain": "imap.gmail.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 2,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2607:f8b0:4004:c19::6d",
+          "ttl": 296
+        },
+        {
+          "type": 28,
+          "ip": "2607:f8b0:4004:c19::6c",
+          "ttl": 296
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 925
+    },
+    {
+      "kind": "control",
+      "domain": "outlook.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 9,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "52.96.111.82",
+          "ttl": 76
+        },
+        {
+          "type": 1,
+          "ip": "52.96.172.98",
+          "ttl": 76
+        },
+        {
+          "type": 1,
+          "ip": "52.96.214.50",
+          "ttl": 76
+        },
+        {
+          "type": 1,
+          "ip": "52.96.222.194",
+          "ttl": 76
+        },
+        {
+          "type": 1,
+          "ip": "52.96.222.226",
+          "ttl": 76
+        },
+        {
+          "type": 1,
+          "ip": "52.96.223.2",
+          "ttl": 76
+        },
+        {
+          "type": 1,
+          "ip": "52.96.228.130",
+          "ttl": 76
+        },
+        {
+          "type": 1,
+          "ip": "52.96.229.242",
+          "ttl": 76
+        },
+        {
+          "type": 1,
+          "ip": "52.96.91.34",
+          "ttl": 76
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1213
+    },
+    {
+      "kind": "control",
+      "domain": "outlook.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1211
+    },
+    {
+      "kind": "filter",
+      "domain": "ad.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2195
+    },
+    {
+      "kind": "filter",
+      "domain": "ad.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2556
+    },
+    {
+      "kind": "filter",
+      "domain": "ads.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 10,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "47.246.48.178",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.179",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.180",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.181",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.182",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.183",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.184",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.185",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1214
+    },
+    {
+      "kind": "filter",
+      "domain": "ads.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 2,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1499
+    },
+    {
+      "kind": "filter",
+      "domain": "ad.toutiao.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 4,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "23.44.201.175",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "23.44.201.182",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1735
+    },
+    {
+      "kind": "filter",
+      "domain": "ad.toutiao.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 2,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 908
+    },
+    {
+      "kind": "filter",
+      "domain": "log-api.pangolin-sdk-toutiao.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1194
+    },
+    {
+      "kind": "filter",
+      "domain": "log-api.pangolin-sdk-toutiao.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2553
+    },
+    {
+      "kind": "filter",
+      "domain": "ads0-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1133
+    },
+    {
+      "kind": "filter",
+      "domain": "ads0-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1011
+    },
+    {
+      "kind": "filter",
+      "domain": "ads1-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1608
+    },
+    {
+      "kind": "filter",
+      "domain": "ads1-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 716
+    },
+    {
+      "kind": "filter",
+      "domain": "ads2-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1457
+    },
+    {
+      "kind": "filter",
+      "domain": "ads2-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 820
+    },
+    {
+      "kind": "filter",
+      "domain": "ads3-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2053
+    },
+    {
+      "kind": "filter",
+      "domain": "ads3-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 989
+    },
+    {
+      "kind": "filter",
+      "domain": "ads4-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 715
+    },
+    {
+      "kind": "filter",
+      "domain": "ads4-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 910
+    },
+    {
+      "kind": "filter",
+      "domain": "ads5-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "0.0.0.0",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2961
+    },
+    {
+      "kind": "filter",
+      "domain": "ads5-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://dns.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 1,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "::",
+          "ttl": 3600
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 2851
+    },
+    {
+      "kind": "control",
+      "domain": "ad.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 17,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "124.232.144.220",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "27.222.17.33",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "59.80.57.40",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "103.216.136.169",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "106.41.200.234",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "111.32.179.202",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "111.62.47.86",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "112.30.137.97",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "112.45.115.219",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "113.125.209.57",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "117.92.245.191",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "120.199.71.86",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "120.221.208.238",
+          "ttl": 298
+        },
+        {
+          "type": 1,
+          "ip": "120.240.184.100",
+          "ttl": 298
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 907
+    },
+    {
+      "kind": "control",
+      "domain": "ad.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 5,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2607:a400:c:312::9",
+          "ttl": 118
+        },
+        {
+          "type": 28,
+          "ip": "2604:980:3007:124::2a",
+          "ttl": 118
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1381
+    },
+    {
+      "kind": "control",
+      "domain": "ads.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 10,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "47.246.48.181",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.182",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.183",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.184",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.185",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.178",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.179",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.180",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 901
+    },
+    {
+      "kind": "control",
+      "domain": "ads.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 2,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1314
+    },
+    {
+      "kind": "control",
+      "domain": "ad.toutiao.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 4,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "23.44.201.182",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "23.44.201.175",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1615
+    },
+    {
+      "kind": "control",
+      "domain": "ad.toutiao.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 2,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1120
+    },
+    {
+      "kind": "control",
+      "domain": "log-api.pangolin-sdk-toutiao.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 11,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "106.39.251.64",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "106.39.251.57",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "106.39.251.58",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "106.39.251.59",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "106.39.251.60",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "106.39.251.61",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "106.39.251.62",
+          "ttl": 56
+        },
+        {
+          "type": 1,
+          "ip": "106.39.251.63",
+          "ttl": 56
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 700
+    },
+    {
+      "kind": "control",
+      "domain": "log-api.pangolin-sdk-toutiao.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 3,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1469
+    },
+    {
+      "kind": "control",
+      "domain": "ads0-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 3,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 701
+    },
+    {
+      "kind": "control",
+      "domain": "ads0-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 3,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1728
+    },
+    {
+      "kind": "control",
+      "domain": "ads1-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 3,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 1764
+    },
+    {
+      "kind": "control",
+      "domain": "ads1-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 3,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 905
+    },
+    {
+      "kind": "control",
+      "domain": "ads2-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 3,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 935
+    },
+    {
+      "kind": "control",
+      "domain": "ads2-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 3,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 2015
+    },
+    {
+      "kind": "control",
+      "domain": "ads3-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 10,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "47.246.48.181",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.182",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.183",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.184",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.185",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.178",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.179",
+          "ttl": 60
+        },
+        {
+          "type": 1,
+          "ip": "47.246.48.180",
+          "ttl": 60
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 699
+    },
+    {
+      "kind": "control",
+      "domain": "ads3-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 4,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2404:2280:199:0:3::12",
+          "ttl": 57
+        },
+        {
+          "type": 28,
+          "ip": "2404:2280:199:0:3::13",
+          "ttl": 57
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 926
+    },
+    {
+      "kind": "control",
+      "domain": "ads4-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 3,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 2002
+    },
+    {
+      "kind": "control",
+      "domain": "ads4-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 3,
+      "answer_count": 0,
+      "answers": [],
+      "status": "PASS",
+      "elapsed_ms": 913
+    },
+    {
+      "kind": "control",
+      "domain": "ads5-normal-lq.zijieapi.com",
+      "qtype": 1,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 4,
+      "answers": [
+        {
+          "type": 1,
+          "ip": "98.96.213.145",
+          "ttl": 118
+        },
+        {
+          "type": 1,
+          "ip": "98.96.242.53",
+          "ttl": 118
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 1108
+    },
+    {
+      "kind": "control",
+      "domain": "ads5-normal-lq.zijieapi.com",
+      "qtype": 28,
+      "endpoint": "https://unfiltered.adguard-dns.com/dns-query",
+      "http": 200,
+      "content_type": "application/dns-message",
+      "rcode": 0,
+      "answer_count": 4,
+      "answers": [
+        {
+          "type": 28,
+          "ip": "2604:980:3007:124::2a",
+          "ttl": 119
+        },
+        {
+          "type": 28,
+          "ip": "2607:a400:c:312::9",
+          "ttl": 119
+        }
+      ],
+      "status": "PASS",
+      "elapsed_ms": 692
+    }
+  ],
+  "final_candidate_domains": [
+    "ads3-normal.zijieapi.com",
+    "ads5-normal.zijieapi.com",
+    "api-access.pangolin-sdk-toutiao.com",
+    "api-access.pangolin-sdk-toutiao1.com",
+    "ads3-normal-lq.zijieapi.com",
+    "ads5-normal-lq.zijieapi.com"
+  ],
+  "candidate_result": "For all six domains, filter A is 0.0.0.0 and control A has nonzero public records; phone efficacy UNKNOWN"
+}
