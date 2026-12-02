@@ -1,0 +1,82 @@
+{
+  "version": "0.1.0-preview",
+  "status": "CANDIDATE",
+  "phone_status": "PHONE_TEST_REQUIRED",
+  "server_url": "https://dns.adguard-dns.com/dns-query",
+  "domains": [
+    "ads3-normal.zijieapi.com",
+    "ads5-normal.zijieapi.com",
+    "api-access.pangolin-sdk-toutiao.com",
+    "api-access.pangolin-sdk-toutiao1.com",
+    "ads3-normal-lq.zijieapi.com",
+    "ads5-normal-lq.zijieapi.com"
+  ],
+  "matching": "Apple SupplementalMatchDomains: listed domain and subdomains, all apps, no page discrimination",
+  "source": "https://github.com/k6nfmm7dbr-commits/hongguo-lite/blob/1a51ba09a6fdfb99ac763b8a3cf9eeaa412c1231/surge/hongguo-lite.sgmodule",
+  "evidence": [
+    {
+      "domain": "ads3-normal.zijieapi.com",
+      "source_kind": "finite instance of upstream DOMAIN-REGEX",
+      "phone_attribution": "UNKNOWN",
+      "reward_ad_risk": "may fail to load",
+      "source_url": "https://github.com/k6nfmm7dbr-commits/hongguo-lite/blob/1a51ba09a6fdfb99ac763b8a3cf9eeaa412c1231/surge/hongguo-lite.sgmodule"
+    },
+    {
+      "domain": "ads5-normal.zijieapi.com",
+      "source_kind": "finite instance of upstream DOMAIN-REGEX",
+      "phone_attribution": "UNKNOWN",
+      "reward_ad_risk": "may fail to load",
+      "source_url": "https://github.com/k6nfmm7dbr-commits/hongguo-lite/blob/1a51ba09a6fdfb99ac763b8a3cf9eeaa412c1231/surge/hongguo-lite.sgmodule"
+    },
+    {
+      "domain": "api-access.pangolin-sdk-toutiao.com",
+      "source_kind": "finite instance of upstream DOMAIN-KEYWORD",
+      "phone_attribution": "UNKNOWN",
+      "reward_ad_risk": "may fail to load",
+      "source_url": "https://github.com/k6nfmm7dbr-commits/hongguo-lite/blob/1a51ba09a6fdfb99ac763b8a3cf9eeaa412c1231/surge/hongguo-lite.sgmodule"
+    },
+    {
+      "domain": "api-access.pangolin-sdk-toutiao1.com",
+      "source_kind": "finite instance of upstream DOMAIN-KEYWORD",
+      "phone_attribution": "UNKNOWN",
+      "reward_ad_risk": "may fail to load",
+      "source_url": "https://github.com/k6nfmm7dbr-commits/hongguo-lite/blob/1a51ba09a6fdfb99ac763b8a3cf9eeaa412c1231/surge/hongguo-lite.sgmodule"
+    },
+    {
+      "domain": "ads3-normal-lq.zijieapi.com",
+      "source_kind": "publicly listed hostname fact; independently authored finite DNS configuration, not copied upstream rule implementation",
+      "source_url": "https://github.com/GooseAIAgent/ProxyRule/blob/ea660d17c3ee59f3cdd93b771cb16e7d2aa17567/Surge/hongguo-ads/hongguo-ads.list",
+      "phone_attribution": "UNKNOWN",
+      "reward_ad_risk": "may fail to load"
+    },
+    {
+      "domain": "ads5-normal-lq.zijieapi.com",
+      "source_kind": "publicly listed hostname fact; independently authored finite DNS configuration, not copied upstream rule implementation",
+      "source_url": "https://github.com/GooseAIAgent/ProxyRule/blob/ea660d17c3ee59f3cdd93b771cb16e7d2aa17567/Surge/hongguo-ads/hongguo-ads.list",
+      "phone_attribution": "UNKNOWN",
+      "reward_ad_risk": "may fail to load"
+    }
+  ],
+  "excluded": [
+    "snssdk.com",
+    "zijieapi.com",
+    "byteimg.com",
+    "qznovelvod.com",
+    "dig.bdurl.net",
+    "dig.zjurl.cn",
+    "p6-ad-sign.byteimg.com",
+    "p9-ad-sign.byteimg.com",
+    "pglstatp-toutiao.com",
+    "pglstatp-toutiao-b.com",
+    "ad.zijieapi.com",
+    "ads.zijieapi.com",
+    "ad.toutiao.com",
+    "log-api.pangolin-sdk-toutiao.com",
+    "ads0-normal-lq.zijieapi.com",
+    "ads1-normal-lq.zijieapi.com",
+    "ads2-normal-lq.zijieapi.com",
+    "ads4-normal-lq.zijieapi.com"
+  ],
+  "exclusion_reason": "Do not include nonblocking material domains, logging APIs, uncertain app-specific APIs, absent control records, main APIs, generic content domains or forced HTTPDNS fallback; exclusions do not prove complete playback safety",
+  "revision_reason": "Initial eight-domain draft was rejected by computer DNS comparisons. Final candidate has six, not eight: four previously scoped domains plus two lq variants with filtering versus non-filtering A responses."
+}
